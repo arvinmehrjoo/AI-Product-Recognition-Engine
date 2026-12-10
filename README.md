@@ -1,3 +1,10 @@
+# AI Product Recognition Engine
+
+### Intelligent Visual Recognition for Retail Products
+
+An independent computer vision and deep learning project designed to identify retail products from images using DINOv2, visual embeddings, and vector similarity search.
+
+The engine retrieves visually similar products, identifies their corresponding SKUs, and connects recognition results to a product database.
 ## Benefits for Iranian Retail Stores
 
 This technology can provide the foundation for developing a new generation of intelligent retail systems in Iran.
