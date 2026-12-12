@@ -3,6 +3,11 @@
 ### Intelligent Visual Recognition for Retail Products
 
 An independent computer vision and deep learning project designed to identify retail products from images using DINOv2, visual embeddings, and vector similarity search.
+## System Architecture
+
+The following diagram illustrates the overall architecture and product recognition workflow of the system.
+
+![System Architecture](system-architecture.png)
 
 The engine retrieves visually similar products, identifies their corresponding SKUs, and connects recognition results to a product database.
 ## Benefits for Iranian Retail Stores
